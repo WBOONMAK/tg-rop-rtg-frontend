@@ -5,7 +5,7 @@ const API_BASE_URL = 'https://dgnup46aue.execute-api.ap-southeast-7.amazonaws.co
 
 export default function App() {
   const [ropNumber, setRopNumber] = useState('');
-  const [pin, setPin] = useState('');
+  const [pin, setPin] = useState(''); 
   
   // States สำหรับควบคุมหน้าจอ
   const [loading, setLoading] = useState(false);
